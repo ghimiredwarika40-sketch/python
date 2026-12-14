@@ -1,2 +1,2 @@
 okay so here i am learning python
-also i am in the main2 branch
+also i am in the main.2 branch
