@@ -1,0 +1,16 @@
+# # print("hello, \"Dwarika\"")
+# # name = input("What is your name ? ")
+# # print(f"hello, /{name}/")
+# # name = input("name: ")
+# # name = name.strip()
+# # name = name.capitalize()  #only the first word
+# # name = name.title()
+# # name = name.strip().title()(
+# name = input("Name: ").strip().title()
+# print(name)
+# # print('name')
+name = input('name : ')
+first,middle,last=name.split("a")
+print(f"first name: {first}")
+print(f"first name: {middle}")
+print(f"first name: {last}")
